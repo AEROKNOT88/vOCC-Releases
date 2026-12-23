@@ -2,9 +2,6 @@
 
 This page hosts the **vOCC** installer and pilot manual for test pilots. There is no source code here.
 
-vOCC was called **Flight Sim Dispatch (FSD)** up to version 1.0.679. It is the same program: your flights, fleet and
-settings carry over, and an installed FSD updates itself to vOCC.
-
 ## User agreement
 
 vOCC asks you to accept the [User Agreement and Privacy Notice](USER_AGREEMENT.md) when you first start it.
