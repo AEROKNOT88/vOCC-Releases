@@ -1,4 +1,4 @@
-# vOCC — Virtual Operations Control Centre · test builds
+# vOCC — Virtual Operations Control Center · test builds
 
 This page hosts the **vOCC** installer and pilot manual for test pilots. There is no source code here.
 
