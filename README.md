@@ -2,6 +2,9 @@
 
 This page hosts the **vOCC** installer and pilot manual for test pilots. There is no source code here.
 
+vOCC was called **Flight Sim Dispatch (FSD)** up to version 1.0.679. It is the same program: your flights, fleet and
+settings carry over, and an installed FSD updates itself to vOCC.
+
 ## User agreement
 
 vOCC asks you to accept the [User Agreement and Privacy Notice](USER_AGREEMENT.md) when you first start it.
@@ -25,10 +28,20 @@ The pilot manual (PDF) is attached to each release on the [Releases page](../../
 installing vOCC, planning and briefing, the flight map, ACARS, flying the flight, Fleet and maintenance, and
 troubleshooting, with screenshots. Start with the two Quick start chapters.
 
+## New in this update
+
+- **X-Plane 12 (beta)** is a simulator choice. It has not yet been flown in a real X-Plane; testers wanted.
+- **SUITABILITY** is its own tab under Current Flight.
+- VATSIM filing runs in the background.
+- The final load sheet also comes when you push back, and your score shows on ACARS.
+- Better departure runway choice.
+- **Jobs**: trips with several legs, a 10 hour daily limit and check-ins on long flights.
+- Many fixes. The full list is in the manual's change log.
+
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
-- Microsoft Flight Simulator 2024 or 2020.
+- Microsoft Flight Simulator 2024 or 2020. X-Plane 12.1.1 or later is beta.
 - Microsoft Edge WebView2 Runtime. It is already on most PCs. If it is missing, the installer tells you and gives you
   Microsoft's download link.
 - Optional: vPilot, for VATSIM features.
@@ -77,7 +90,7 @@ and choose **Install older version**.
 
 ## Uninstall
 
-Go to **Settings → Apps → Installed apps → vOCC Virtual Operations Control Centre → Uninstall** (an older install may
+Go to **Settings → Apps → Installed apps → vOCC Virtual Operations Control Center → Uninstall** (an older install may
 still be listed as Flight Sim Dispatch). This removes the program, the voices, the shortcuts and the vOCC vPilot plugin.
 It **does not delete your data** in `%LOCALAPPDATA%\FSD`. Delete that folder yourself if you want it gone.
 
