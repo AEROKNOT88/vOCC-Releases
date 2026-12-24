@@ -1,7 +1,7 @@
-# vOCC User Agreement and Privacy Notice — Version 1.0
+# vOCC User Agreement and Privacy Notice — Version 1.1
 
-**vOCC — Virtual Operations Control Centre** (formerly Flight Sim Dispatch)
-Effective 12 December 2026.
+**vOCC — Virtual Operations Control Center** (formerly Flight Sim Dispatch)
+Effective 23 December 2026.
 
 This agreement is between you and **Aeronut Aviation** ("we", "us"), the developer of vOCC. It covers the vOCC
 program, its vPilot plug-in, the dispatcher voices and the online services vOCC connects to (the "online services",
@@ -33,7 +33,7 @@ You may not:
 
 ## 4. Test versions and closed beta
 
-vOCC is in testing. It may crash, lose data or behave unexpectedly, and features may change or be removed. Keep your
+vOCC is still being developed. It may crash, lose data or behave unexpectedly, and features may change or be removed. Keep your
 own copy of anything you cannot afford to lose.
 
 If you were invited to a closed beta, do not share its builds, links or test material outside the organization that
@@ -51,6 +51,7 @@ vOCC installs for your Windows user. Depending on the features you use and your 
 - can change your simulator aircraft's fuel load, adding or removing fuel at the gate;
 - requests services from GSX, answers some GSX prompts, and sets one GSX variable to open GSX's menu;
 - sends messages over Hoppie ACARS/CPDLC and actions to SayIntentions.AI when you use them;
+- reads flight and weather data that your simulator, Active Sky and SayIntentions.AI provide on your computer;
 - can serve an ACARS screen to a phone or tablet on your home network, if you turn that on.
 
 **You are responsible for what happens on your accounts and on online networks.** vOCC acts on your behalf when it
@@ -59,8 +60,8 @@ files, connects, tunes or sends messages. Check automatic actions and be ready t
 ## 6. Other companies' products and data
 
 vOCC works with, and gets data from, products and services run by others, including Microsoft Flight Simulator,
-SimBrief/Navigraph, VATSIM and vPilot, Hoppie, SayIntentions.AI, GSX, and weather, map, chart and airspace
-providers. Their own terms and rules apply to your use of them, including VATSIM's Code of Conduct and Code of
+SimBrief/Navigraph, VATSIM and vPilot, Hoppie, SayIntentions.AI, GSX, Active Sky, Discord, and weather, ATIS, map,
+chart and airspace providers. Their own terms and rules apply to your use of them, including VATSIM's Code of Conduct and Code of
 Regulations. We do not control them and they may change or stop at any time.
 
 vOCC is not affiliated with or endorsed by any of them, or by any airline, aircraft manufacturer or government
@@ -124,14 +125,16 @@ delete this folder; delete it yourself if you want it gone.
 
 ### Sent to the vOCC hub automatically
 
-vOCC has no user account and does not ask for your name or e-mail address. Each installation gets a random ID. The
-hub (hosted on Cloudflare) receives:
+vOCC itself needs no user account and does not ask for your name or e-mail address. The optional Jobs page is the
+exception: it needs a Discord sign-in (see below). Each installation gets a random ID. The hub (hosted on Cloudflare)
+receives:
 
 | What | Why | How long |
 |---|---|---|
-| Install ID, IP address, country, vOCC version, time and type of each request | Running the service, fair limits, preventing abuse and enforcing this agreement | Request records and IP addresses: 30 days. Daily totals: up to 400 days (90 days per install). The install ID, version and country are kept longer |
+| Install ID, IP address, country, vOCC version, time and type of each request | Running the service, fair limits, preventing abuse and enforcing this agreement | Request records and IP addresses: 30 days. Daily totals: up to 400 days (90 days per install). The install ID, version, country, first and last use, request counts and last flight phase and altitude have no set end date |
 | Airport codes, areas or positions needed to answer a data request | Weather, maps, NOTAMs and other data | As part of the request records |
 | While a flight is loaded: callsign, route, flight phase and altitude, about every 2 minutes | Lets us see who is flying what and run the service | Callsign and route are erased after 30 days without use |
+| The airline name and code of a livery you fly, where vOCC has to learn it | So other pilots get the right airline code | No set end date |
 
 This information is **linked to your installation and IP address**, so it is not fully anonymous. If your callsign
 or route could identify you, choose them with that in mind.
@@ -141,14 +144,37 @@ install ID. That record is kept while the agreement applies to you, or until you
 
 ### Shared with other pilots (on by default, can be turned off)
 
-Ride, icing and delay reports (rounded position, altitude, airport, time, weight class, whether on VATSIM) are passed
-to other vOCC pilots without your name or install ID. They expire within hours and are deleted within 24 hours.
+Ride, icing and delay reports (type and strength or cause, rounded position or fix, altitude, airport, flight phase,
+minutes of delay, time, weight class, whether on VATSIM) are passed to other vOCC pilots without your name or install
+ID. The hub keeps your install ID with each report but never shows it. Reports expire within hours and are then
+deleted.
+
+While ground traffic awareness is on, vOCC claims your arrival stand so that two pilots are not given the same one.
+Other vOCC pilots see your callsign, the stand and the time. A claim lapses within about 15 minutes of vOCC closing,
+or about an hour after its time window.
 
 ### Sent only if you agree
 
-**Flight logs.** After a flight, vOCC can send us that flight's system log and any remarks you type. Keys, passwords,
+**Flight logs and error reports.** After a flight, or one that left the gate but did not arrive, vOCC can send us that
+flight's system log and any remarks you type. When vOCC hits an error it can also send a short report with the system
+log and diagnostics from around that time. Both are stored against your install ID. Keys, passwords,
 e-mail addresses, your Windows user name and your VATSIM and SimBrief IDs are removed from the log first. Do not put
 personal information in remarks. Logs are kept for 30 days. You can change your choice in Settings.
+
+### Jobs (only if you sign in)
+
+Signing in with Discord lets vOCC read your Discord ID, display name, and your membership and roles in the vOCC server.
+It does not ask for your e-mail address. The Jobs service (hosted on Cloudflare) stores:
+
+| What | How long |
+|---|---|
+| Your account and pilot record: Discord ID, name, install ID, sign-up decision and status, when you were last seen, and your pay records | No set end date |
+| Bookings: aircraft, route, load, times, OUT/OFF/ON/IN, and any time change or missed check-in | Removed about a day after they finish |
+| Flown flights: route, times, load, pay, fines and diversions | 7 days, except your last 50 flights, which have no set end date |
+| Records of administrator actions | 365 days |
+
+The developer and Jobs administrators can see these records, including your Discord name and ID. Signing out removes
+the sign-in from your computer; it does not delete the account.
 
 ### Warnings, bans and appeals
 
@@ -159,7 +185,10 @@ Discord name, is used only to handle it and is kept for up to 400 days.
 ### Sent to other services
 
 - vOCC fetches some data directly from providers, who see your IP address and the request.
-- SimBrief receives your pilot ID; VATSIM receives your flight plan; you sign in to VATSIM on VATSIM's own page.
+- SimBrief receives your pilot ID and the flight details you send it to plan; VATSIM receives your flight plan; you
+  sign in to VATSIM on VATSIM's own page.
+- If you sign in to Navigraph, the sign-in codes pass through the vOCC hub, which does not store them.
+- Discord handles the Jobs sign-in.
 - Hoppie receives your logon code, callsign and messages.
 - SayIntentions.AI receives your SayIntentions key and the actions you use. These pass through the vOCC hub, which
   does not store them.
@@ -169,7 +198,7 @@ the law requires it.
 
 ### Your choices
 
-You can ask us what the hub holds about your install, or ask us to delete it, on the vOCC Discord server. We may keep
+You can ask us what the hub or the Jobs service holds about you, or ask us to delete it, on the vOCC Discord server. We may keep
 what we need to enforce an active ban. You can stop all collection by no longer using vOCC.
 
 ## 10. The online services
